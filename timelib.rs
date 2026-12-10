@@ -1,4 +1,4 @@
-use crate::mlc::types::time::{DateTime, TimeParse};
+use crate::mlc::types::std::time::{DateTime, TimeParse};
 
 const TIME_RS_US: i128 = 1_000_000;
 const TIME_RS_MINUTE: i128 = 60 * TIME_RS_US;

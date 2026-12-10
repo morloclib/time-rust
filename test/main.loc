@@ -1,4 +1,4 @@
-module test-time-rust (test)
+module time-rust.test (test)
 
 import time.test (test)
 import time-rust
